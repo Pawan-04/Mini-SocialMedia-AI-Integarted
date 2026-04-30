@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "imagekit": "^6.0.0",
+    "nodemon": "^3.1.14",
+    "uuid": "^13.0.0"
+  }
+}
